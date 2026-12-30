@@ -1,4 +1,5 @@
-:root { --bg:#2b1d4e; --text:#fdf7ff; --line:#ffffff33; --yellow:#ffd166; --mint:#7ee8c7; }
+/* Light theme. --yellow ab purple hai aur --mint ab dark green; naam purane rakhe hain taake baki code na toote. */
+:root { --bg:#f8f6ff; --text:#2b1d4e; --line:#2b1d4e26; --yellow:#6d28d9; --mint:#0b7059; }
 * { box-sizing:border-box; margin:0; padding:0; }
 html { scroll-behavior:smooth; }
 body { background:var(--bg); color:var(--text); font:17px/1.7 Figtree,sans-serif; }
@@ -13,7 +14,7 @@ section { padding-top:80px; }
 h2 { font-size:1.9rem; color:var(--mint); margin-bottom:12px; }
 details, .item { border-bottom:1px solid var(--line); padding:18px 12px; }
 details { transition:background .3s, padding .3s; }
-details:hover, details[open] { background:#ffffff12; padding-left:24px; }
+details:hover, details[open] { background:#6d28d914; padding-left:24px; }
 summary { font-size:1.3rem; cursor:pointer; }
 details p { margin-top:10px; max-width:65ch; }
 a { color:var(--mint); font-weight:600; }
